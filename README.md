@@ -65,11 +65,6 @@ poza sandboxem. `/onboard` uruchamiasz ręcznie tylko w tym repozytorium; nie je
 
 ### Ćw. 4: pełne rez-delivery
 
-<<<<<<< HEAD
-1. Zrób fork `jploskonka/workshop-ai-toolkit-d`, sklonuj swój fork i utwórz gałąź `skill/<twoje-imie>-<skill>`.
-2. Popraw skill `rez-*`, uruchom `npm run lint`, wypchnij gałąź do forka i otwórz PR do `main` w `jploskonka/workshop-ai-toolkit-d`. Szczegóły w [CONTRIBUTING.md](CONTRIBUTING.md).
-3. Pełne CI startuje automatycznie. Eval porównuje punkty i koszt wersji z PR-a i wersji bazowej.
-=======
 1. Zrób fork `jploskonka/workshop-ai-toolkit-d` na GitHubie i sklonuj swój fork:
    `git clone <URL twojego forka>`, potem `cd workshop-ai-toolkit-d`.
 2. Utwórz gałąź `skill/<twoje-imie>-<skill>` i uruchom `claude`.
@@ -84,7 +79,6 @@ poza sandboxem. `/onboard` uruchamiasz ręcznie tylko w tym repozytorium; nie je
    w `jploskonka/workshop-ai-toolkit-d`. Opis PR-a weź z `pr-description`.
 6. Poczekaj na CI (kilka minut). Gotowe: check `gate` jest zielony, a w PR-ze jest komentarz
    z wynikiem lintu, kontroli bezpieczeństwa, evala i kosztem.
->>>>>>> dd5b0d6 (feat: zadania Ćw. 4 jako tickety dla /rez-delivery)
 
 CI ocenia zmiany w skillach. PR bez zmiany w skillu przejdzie bez evala i bez komentarza.
 
